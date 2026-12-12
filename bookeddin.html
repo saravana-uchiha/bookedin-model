@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookin</title>
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQud_TaeLQIMhF2WvK46WgOSmT6zMPLh9yw2y0jEuKFg&s=10">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+    <header id="heading">
+        <h1 id="top"><strong>BOOKEDIN</strong></h1>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="\JAVA SCRIPT\studentform.html">Form</a></li>
+            <li><a href="todo.html">Todo</a></li>
+        </ul>
+    </header>
+    <div id="box-container" class="container">
+        <div id="box1" class="box">
+            <h2 >Albert Eistein</h2>
+            <h5>Black hole</h5>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Illum iste dolore numquam amet magni, non
+                commodi temporibus quibusdam quisquam repellendus quam, deserunt voluptas minima ullam esse nemo
+                reiciendis consectetur sunt?</p>
+            <button onclick="Delete(event)">Delete</button>
+        </div>
+    </div>
+    <div id="popup-container">
+        <h2>Add Book</h2>
+        <input type="text" placeholder="Author" id="name">
+        <input type="text" placeholder="Book Name" id="bookname">
+        <textarea name="short explain" id="short-dis" placeholder="Short Discription"></textarea>
+        <button id="insert">Add</button>
+        <button id="close">Close</button>
+    </div>
+    <div id="popup-overlay"></div>
+    <button id="add" class="plus"><strong>+</strong></button>
+</body>
+
+</html>
+<script src="script.js"></script>
